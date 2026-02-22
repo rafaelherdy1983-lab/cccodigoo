@@ -1,0 +1,11 @@
+quantidade = int(input("digite a quantidade de alunos: "))
+
+aprovados = 0
+
+for i in range(quantidade):
+    nota = float(input(f"digite a nota do aluno {i+1}: "))
+
+    if nota >= 6:
+        aprovados +=1
+
+print(f"\ntotal de alunos que passaram: {aprovados}")
